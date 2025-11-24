@@ -1,0 +1,93 @@
+﻿Traffic Log: {'timestamp': '2025-04-03 09:29:27', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:28', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:31', 'source_node': 'ubuntu_workstation', 'destination_node': 'ubuntu_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:32', 'source_node': 'ubuntu_workstation', 'destination_node': 'ubuntu_workstation', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:32', 'source_node': 'ubuntu_workstation', 'destination_node': 'ubuntu_workstation', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:33', 'source_node': 'ubuntu_workstation', 'destination_node': 'ecommerce_web', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:34', 'source_node': 'ecommerce_web', 'destination_node': 'ecommerce_web', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:38', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:39', 'source_node': 'website_directory', 'destination_node': 'website_directory', 'service': 'File Encryption'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:40', 'source_node': 'website_directory', 'destination_node': 'website_directory', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:41', 'source_node': 'website_directory', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:42', 'source_node': 'website_directory', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:43', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'Lateral Move using HTTPS'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:44', 'source_node': 'web_server', 'destination_node': 'web_server', 'service': 'SQL Injection Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:45', 'source_node': 'web_server', 'destination_node': 'web_server', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:46', 'source_node': 'web_server', 'destination_node': 'web_server', 'service': 'Agent Hiding'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:48', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:49', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:51', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:52', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:53', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:55', 'source_node': 'linux_workstation', 'destination_node': 'windows_workstation2', 'service': 'Lateral Move using RDP'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:55', 'source_node': 'windows_workstation2', 'destination_node': 'windows_workstation2', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:56', 'source_node': 'windows_workstation2', 'destination_node': 'windows_workstation2', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:58', 'source_node': 'windows_workstation2', 'destination_node': 'ecommerce_web', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:29:59', 'source_node': 'ecommerce_web', 'destination_node': 'ecommerce_web', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:00', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Remote Connect using SMB'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:01', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Remote'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:03', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'File Encryption'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:05', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:08', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:09', 'source_node': 'website_directory', 'destination_node': 'website_directory', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:11', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:12', 'source_node': 'web_server', 'destination_node': 'web_server', 'service': 'Agent Hiding'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:13', 'source_node': 'web_server', 'destination_node': 'web_server', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:16', 'source_node': 'web_server', 'destination_node': 'web_server', 'service': 'SQL Injection Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:18', 'source_node': 'web_server', 'destination_node': 'web_server', 'service': 'Agent Hiding'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:21', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:22', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:23', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:25', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:26', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:29', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:30', 'source_node': 'linux_workstation', 'destination_node': 'windows_workstation2', 'service': 'Lateral Move using RDP'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:31', 'source_node': 'windows_workstation2', 'destination_node': 'windows_workstation2', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:32', 'source_node': 'windows_workstation2', 'destination_node': 'windows_workstation2', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:33', 'source_node': 'windows_workstation2', 'destination_node': 'ecommerce_web', 'service': 'Remote Connect using SMB'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:34', 'source_node': 'windows_workstation2', 'destination_node': 'ecommerce_web', 'service': 'Privilege Escalation Remote'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:40', 'source_node': 'windows_workstation2', 'destination_node': 'ecommerce_web', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:43', 'source_node': 'ecommerce_web', 'destination_node': 'ecommerce_web', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:45', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Remote Connect using SMB'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:46', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Remote'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:47', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'File Encryption'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:48', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:51', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:52', 'source_node': 'website_directory', 'destination_node': 'website_directory', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:54', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'Remote Connect using SMB'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:55', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'SQL Injection Remote'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:56', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'Agent Hiding'}
+Traffic Log: {'timestamp': '2025-04-03 09:30:59', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:00', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:02', 'source_node': 'ubuntu_workstation', 'destination_node': 'ubuntu_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:02', 'source_node': 'ubuntu_workstation', 'destination_node': 'ubuntu_workstation', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:03', 'source_node': 'ubuntu_workstation', 'destination_node': 'ecommerce_web', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:05', 'source_node': 'ecommerce_web', 'destination_node': 'ecommerce_web', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:06', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Remote Connect using SMB'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:07', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Remote'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:08', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'File Encryption'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:10', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:10', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:11', 'source_node': 'website_directory', 'destination_node': 'website_directory', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:12', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'Remote Connect using SMB'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:13', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:14', 'source_node': 'web_server', 'destination_node': 'web_server', 'service': 'Agent Hiding'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:16', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:17', 'source_node': 'windows_workstation', 'destination_node': 'windows_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:24', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:26', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:27', 'source_node': 'linux_workstation', 'destination_node': 'linux_workstation', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:28', 'source_node': 'linux_workstation', 'destination_node': 'windows_workstation2', 'service': 'Lateral Move using RDP'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:28', 'source_node': 'windows_workstation2', 'destination_node': 'windows_workstation2', 'service': 'Agent Self Install'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:29', 'source_node': 'windows_workstation2', 'destination_node': 'windows_workstation2', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:31', 'source_node': 'windows_workstation2', 'destination_node': 'ecommerce_web', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:32', 'source_node': 'ecommerce_web', 'destination_node': 'ecommerce_web', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:33', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Remote Connect using SMB'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:34', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Remote'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:35', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'File Encryption'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:36', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Privilege Escalation Local'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:38', 'source_node': 'ecommerce_web', 'destination_node': 'website_directory', 'service': 'Lateral Move using HTTP'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:38', 'source_node': 'website_directory', 'destination_node': 'website_directory', 'service': 'Scan'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:40', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'Remote Connect using SMB'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:41', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'SQL Injection Remote'}
+Traffic Log: {'timestamp': '2025-04-03 09:31:42', 'source_node': 'website_directory', 'destination_node': 'web_server', 'service': 'Agent Hiding'}
